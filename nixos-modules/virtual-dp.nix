@@ -7,10 +7,9 @@
   ];
 
   hardware.firmware = [
-    (pkgs.runCommandNoCC "fetch-edid" { } ''
-      curl -o edid.bin "https://edid.build/3858c47e-bcd4-4d3b-8097-6832ac14e4c1"
+    (pkgs.runCommandNoCC "fetch-edid" { buildInputs = [ pkgs.curl ];} ''
       mkdir -p $out/lib/firmware/edid
-      cp edid.bin $out/lib/firmware/edid/edid.bin
+      curl -L -o $out/lib/firmware/edid/edid.bin https://edid.build/3858c47e-bcd4-4d3b-8097-6832ac14e4c1
     '')
   ];
 }
