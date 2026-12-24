@@ -1,3 +1,4 @@
+# inspo: https://mattducharme.dev/posts/fake-linux-display/
 { pkgs,
   ...}:
 {
