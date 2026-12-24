@@ -90,7 +90,7 @@
           inputs.sops-nix.nixosModules.sops
           ./hosts/server/configuration.nix
           ./hosts/server/hardware-configuration.nix
-          # ./nixos-modules/server.nix
+          ./nixos-modules/server.nix
         ];
       };
     };
@@ -119,7 +119,6 @@
         inherit pkgs;
         modules = [
           ./hosts/server/home.nix
-          ./home-manager-modules/server.nix
         ];
       };
     };

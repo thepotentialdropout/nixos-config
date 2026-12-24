@@ -10,7 +10,7 @@
     # ./nextcloud.nix
     # ./pihole.nix
     ./mailserver.nix
-    ./rustdesk.nix
+    # ./rustdesk.nix
   ];
 
 }
