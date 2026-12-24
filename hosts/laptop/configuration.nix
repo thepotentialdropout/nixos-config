@@ -1,6 +1,3 @@
-# Edit this configuration file to define what should be installed on
-# your system.  Help is available in the configuration.nix(5) man page
-# and in the NixOS manual (accessible by running ‘nixos-help’).
 {
   config,
   pkgs,
@@ -17,28 +14,23 @@
   };
   
 
-  # Bootloader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.systemd-boot.editor = false;
-
   boot.kernelPackages = pkgs.linuxPackages_latest;
-  networking.hostName = "nixos"; 
-
-  # Configure network proxy if necessary
-  # networking.proxy.default = "http://user:password@proxy:port/";
-  # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
+   
+  networking.hostName = "laptop"; 
 
   networking.networkmanager.enable = true;
   rtwfixes.enable = true;
+  services.mullvad-vpn = {
+    enable = true;
+  };
 
   time.timeZone = "Europe/London";
-
   i18n.defaultLocale = "en_GB.UTF-8";
-
-  services.xserver.enable = true;
-
-  services.displayManager.sddm.enable = true;
-  services.desktopManager.plasma6.enable = true;
+  
+  i3-config.enable = true;
+  kde-macos.enable = false;
 
   services.xserver.xkb = {
     layout = "us";
@@ -55,38 +47,26 @@
     pulse.enable = true;
   };
 
-
   users.users.user = {
     isNormalUser = true;
     description = "user";
     extraGroups = ["networkmanager" "wheel" "dialout"];
     packages = with pkgs; [
-      kdePackages.kate
     ];
   };
 
-
-  nixpkgs.config.allowUnfree = true;
-
   programs.zsh.enable = true;
+  users.defaultUserShell = pkgs.zsh;
   environment.systemPackages = with pkgs; [
     vim 
     wget
     alacritty
-    zsh
     git
     home-manager
   ];
 
-  nix.settings.experimental-features = ["nix-command flakes"];
-
-  # Some programs need SUID wrappers, can be configured further or are
-  # started in user sessions.
-  # programs.mtr.enable = true;
-  # programs.gnupg.agent = {
-  #   enable = true;
-  #   enableSSHSupport = true;
-  # };
+  nixpkgs.config.allowUnfree = true;
+  nix.settings.experimental-features = ["nix-command flakes pipe-operators"];
 
   services.openssh.enable = true;
 

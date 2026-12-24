@@ -3,6 +3,7 @@
   pkgs,
   lib,
   inputs,
+  system,
   ...
 }: {
   imports = [
@@ -32,30 +33,41 @@
   nixpkgs.config.allowUnfree = true;
   nixpkgs.config.allowInsecure = true;
 
-  shell-aliases.enable = true;
+  zsh-config.enable = true;
 
   # The home.packages option allows you to install Nix packages into your
   # environment.
-  home.packages = [
-    pkgs.devenv
-    pkgs.htop
-    pkgs.tree
-    pkgs.nerd-fonts.jetbrains-mono
-    pkgs.obs-studio
-    pkgs.alacritty
-    pkgs.file
-    pkgs.obsidian
-    pkgs.gparted
-    pkgs.kdePackages.plasma-browser-integration
-    pkgs.kdePackages.knights
-    pkgs.stockfish
-    pkgs.libsForQt5.qtstyleplugin-kvantum
-    pkgs.fastfetch
-    pkgs.lavat
-    pkgs.sops
-    pkgs.dig
-    pkgs.net-tools
-    pkgs.libreoffice
+  home.packages = with pkgs; [
+    #todo: clean packages and put any-nix-shell into zsh.nix
+    alacritty
+    any-nix-shell
+    devenv
+    dig
+    fastfetch
+    file
+    fzf
+    gparted
+    htop
+    lavat
+    libreoffice
+    libsForQt5.qtstyleplugin-kvantum
+    vlc
+    localsend
+    man-pages
+    mullvad
+    nerd-fonts.jetbrains-mono
+    net-tools
+    obs-studio
+    obsidian
+    kdePackages.okular
+    openboardview
+    rustdesk-flutter
+    sops
+    stockfish
+    tree
+    yazi
+
+    # inputs.plumj-am.packages.${system}.raddebugger
 
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
