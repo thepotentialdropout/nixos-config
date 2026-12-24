@@ -8,7 +8,7 @@
     ./immich.nix
     ./microbin.nix
     # ./nextcloud.nix
-    ./pihole.nix
+    # ./pihole.nix
     ./mailserver.nix
     ./rustdesk.nix
   ];

@@ -12,6 +12,8 @@
     dns.hosts = [ "192.168.1.188 hostname.domain" ];
  
     openfirewallDNS = true;
+
+    webserver.port = 8433;
   };
 
   lists = [    # Lists can be added via URL
@@ -24,9 +26,9 @@
   ];
 };
 
-services.pihole-web = {
-  enable = true;
-  ports = [ "443s" ];
-};
+# services.pihole-web = {
+#   enable = true;
+#   ports = [ "8443" ];
+# };
 
 }
