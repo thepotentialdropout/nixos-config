@@ -11,6 +11,8 @@
     # ./pihole.nix
     ./mailserver.nix
     # ./rustdesk.nix
+    # ./reframe.nix 
+    ./xrdp.nix
   ];
 
 }

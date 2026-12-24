@@ -7,7 +7,7 @@
     enable = true;
     configs.main = {
       reframe = {
-        card = "card0";
+        card = "card1";
         connector = "eDP-1";
         rotation = 0;
         desktop-width = 1920;

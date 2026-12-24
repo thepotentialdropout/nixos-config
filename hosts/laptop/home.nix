@@ -63,6 +63,7 @@
     openboardview
     rustdesk-flutter
     tigervnc
+    x11vnc
     sops
     stockfish
     tree
