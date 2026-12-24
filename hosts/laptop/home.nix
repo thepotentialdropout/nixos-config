@@ -64,6 +64,7 @@
     rustdesk-flutter
     tigervnc
     x11vnc
+    freerdp
     sops
     stockfish
     tree

@@ -12,7 +12,8 @@
     ./mailserver.nix
     # ./rustdesk.nix
     # ./reframe.nix 
-    ./xrdp.nix
+    # ./xrdp.nix
+    ./libvirt.nix 
   ];
 
 }

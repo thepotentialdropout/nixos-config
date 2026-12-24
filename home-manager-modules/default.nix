@@ -5,6 +5,7 @@
 }: {
   imports = [
     # ./plasma-manager.nix
+    ./virt-manager.nix
     ./git.nix
     ./alacritty.nix
     ./nvf.nix
