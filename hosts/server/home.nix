@@ -27,6 +27,7 @@
   # environment.
   home.packages = with pkgs; [
     
+    rustdesk
     dig
     git
     net-tools
