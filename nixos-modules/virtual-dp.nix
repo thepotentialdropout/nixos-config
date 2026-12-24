@@ -1,15 +1,17 @@
 { pkgs,
   ...}:
 {
-  boot.kernelParams = [
-    "drm.edid_firmware=DP-1:edid/edid.bin"
-    "video=DP-1:D"
-  ];
 
-  hardware.firmware = [
+  hardware = {
+    display.outputs."DP-1" = {
+      edid = "edid.bin";
+      mode = "e";
+    };
+    firmware = [
     (pkgs.runCommandNoCC "fetch-edid" { } ''
       mkdir -p $out/lib/firmware/edid
       cp ${./edid.bin} $out/lib/firmware/edid/edid.bin
     '')
   ];
+  };
 }

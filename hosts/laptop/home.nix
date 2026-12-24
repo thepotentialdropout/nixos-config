@@ -62,6 +62,7 @@
     kdePackages.okular
     openboardview
     rustdesk-flutter
+    tigervnc
     sops
     stockfish
     tree
