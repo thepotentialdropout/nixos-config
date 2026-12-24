@@ -93,15 +93,16 @@
           lsp.servers = [ "emmet-ls" ];
         };
 
-        nix.enable = true;
-        nix.lsp.enable = true;
-        typescript.enable = true;
-        rust.enable = true;
         arduino.enable = true;
         assembly.enable = true;
         clang.enable = true;
-        lua.enable = true;
         css.enable = true;
+        lua.enable = true;
+        nix.enable = true;
+        nix.lsp.enable = true;
+        python.enable = true;
+        rust.enable = true;
+        typescript.enable = true;
       };
 
       keymaps = [

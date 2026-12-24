@@ -45,10 +45,10 @@
       url = "github:nix-media-server/nixarr";
     };
 
-    plumj-am = {
-      url = "github:plumj-am/nixos";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # plumj-am = {
+    #   url = "github:plumj-am/nixos";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
 
   };

@@ -51,6 +51,7 @@
     lavat
     libreoffice
     libsForQt5.qtstyleplugin-kvantum
+    vlc
     localsend
     man-pages
     mullvad
@@ -60,12 +61,13 @@
     obsidian
     kdePackages.okular
     openboardview
+    rustdesk-flutter
     sops
     stockfish
     tree
     yazi
 
-    inputs.plumj-am.packages.${system}.raddebugger
+    # inputs.plumj-am.packages.${system}.raddebugger
 
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.

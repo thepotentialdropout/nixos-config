@@ -6,6 +6,7 @@
 {
   programs.tmux = {
     enable = true;
+    plugins = with pkgs.tmuxPlugins; [ ];
     extraConfig = ''
       # resize pane
       
@@ -19,4 +20,8 @@
     '';
 
   };
+   
+  home.packages = with pkgs; [
+    tmux-sessionizer
+  ];
 }

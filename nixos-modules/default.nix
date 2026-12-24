@@ -10,5 +10,7 @@
     ./sops.nix
     ./kde-macos.nix
     ./i3.nix
+    ./gc.nix
+    ./rustdesk.nix
   ];
 }
